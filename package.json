@@ -1,0 +1,1 @@
+{"author":"","dependencies":{"ethers":"^6.17.0"},"description":"Assignment 11: EIP-191 sign and verify with ethers.js","keywords":[],"license":"ISC","main":"eip191.js","name":"11-eip191-ethers","scripts":{"start":"node --env-file=.env eip191.js"},"type":"commonjs","version":"1.0.0"}
